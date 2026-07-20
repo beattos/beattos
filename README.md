@@ -15,4 +15,4 @@ CS graduate (Holon Institute of Technology, 2023–2026) based in Tel Aviv, focu
 
 ## Contact
 
-[beatos5online@gmail.com](mailto:beatos5cs@gmail.com)
+[beatos5cs@gmail.com](mailto:beatos5cs@gmail.com)
